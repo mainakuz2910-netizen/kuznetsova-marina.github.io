@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="styles/style.css" type="text/css">
+        <title>Основы 2D анимации в GIMP</title>
+    </head>
+    <body>
+        <div class="header">
+            <div class="header-head">
+                <a href="index.html">2D Animation</a>
+            </div>
+            <div class="header-body">
+                <div class="header-body-text" >
+                    <h1>Основы 2D анимации в GIMP</h1>
+                    <p>Здесь мы разберемся, как делать простейшую анимацию в GIMP</p>
+                </div>
+                
+            </div>
+        </div>
+        <div>
+            <div class="card-container">
+                <div class="card witout-border highlight-text">
+                    Здесь вы познакомитесь с основами 2D анимации в GIMP.<br>
+                    В данной статье вы найдете алгоритм для самой простейшей анимации в GIMP и сможете повторить её самостоятельно.<br>
+                    <br>
+                    Разберем пошагово, как создать самую простую анимацию в GIMP.<br>
+                    <br>
+                    Для этого:
+                </div>
+                <div class="card witout-border regular-text">
+                    1. Создаем новый проект.
+                </div>
+                <div class="card witout-border regular-text">
+                    <div>
+                        2. Затем на панели инструментов выбираем «Текст»<br><br>
+                        <img src="images/gimp/1.png">
+                    </div>
+                </div>
+                <div class="card witout-border regular-text">
+                    3. После это нажимаем на рабочий холст и активируем текстовую область и вводим с клавиатуры цифру 1.
+                </div>
+                <div class="card witout-border regular-text">
+                    <div>
+                        4. После этого выбираем инструмент «Выравнивание», и нажимаем по цифре, после этого выбираем на панели выравнивание «Центрировать по вертикальной оси» и на панели распределение «Равноудаленно расположить центры объектов по горизонтали».<br><br>
+                        <img src="images/gimp/2.jpg" width="600px">
+                    </div>
+                </div>
+                <div class="card witout-border regular-text">
+                    5. Теперь объединяем текстовый слой и фоновый, для этого вызываем контекстное меню по верхнему слою и выбираем «Объединить с предыдущим».
+                </div>
+                <div class="card witout-border regular-text">
+                    <div>
+                        6. Проделываем те же действия с другими цифрами
+                        Важное замечание, чтобы цифры в анимации не наслаивались друг на друга нужно создать между цифрами дополнительные слои с чисто белым фоном
+                        Далее, для того чтобы наша анимация начала работать нужно, зайти во вкладку «Фильтры» выбрать «Анимация» и затем «Воспроизведение».<br><br>
+                        <img src="images/gimp/3.png" width="600px">
+                    </div>
+                </div>
+
+                <div class="card witout-border highlight-text">
+                    Теперь мы получили нашу самую простую анимацию, но цифры в анимации переключатся слишком быстро. Для того чтобы анимация была более плавной, нужно в названии слоя сделать приписку (1000 ms), что означает, что новый кадр будет появляться на экране через 1 секунду.
+                </div>
+
+                <div class="card witout-border highlight-text">
+                    Теперь можно сохранить нашу анимацию в GIF формате, для этого:
+                </div>
+
+                <div class="card witout-border regular-text">
+                    1.  Переходим во вкладку «Файл» затем «Экспортировать» и приписываем к имени файла расширение GIF.
+                </div>
+                <div class="card witout-border regular-text">
+                    2.  Нажимаем «Экспортировать».
+                </div>
+                <div class="card witout-border regular-text">
+                    3. В появившемся диалоговом окне ставим галочку напротив «Сохранить как анимацию».
+                </div>
+
+                <div class="card witout-border highlight-text">
+                    Наконец, мы получили нашу готовую, плавную анимацию, и при открытии этого файла он будет воспроизводиться как анимация.
+                </div>
+
+                <div class="card witout-border regular-text">
+                    <img src="images/gimp/02_animaciya-v-gimpe.gif" width="400px">
+                </div>
+                <br>
+                <br>
+                <br>
+                <br>
+            </div>
+        </div>
+        
+
+        <div class="footer">
+            <p>Кузнецова Марина Алексеевна 2026</p>
+        </div>
+    </body>
+</html>

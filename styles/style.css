@@ -1,0 +1,161 @@
+a {
+    text-decoration:none;
+}
+
+body { margin: 0; padding: 0; }
+
+.footer {
+    background-color: #00000087;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    padding: 20px;
+    text-align: center;
+}
+
+.header {
+    background-image: url('../images/header-bg.png');
+    height: 782px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #c38cfc;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-head {
+    background-color: #000000bd;
+    color: white;
+    font-size: 27px;
+    font-weight: 600;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+.header-head a {
+    color: white;
+}
+
+.header-body {
+    background-color: #00000087;
+    flex: 1 1 auto;
+    text-align: center;
+    font-family: Georgia, serif;
+    padding-top: 200px;
+}
+
+.header-body h1 {
+    font-size: 58px;
+}
+
+.header-body p {
+    font-size: 28px;
+}
+
+.header-body-text {
+    display: inline-block;
+    width: 800px;
+    color: white;
+}
+
+.card-container {
+    display: flex;
+    flex-direction: column;
+    width: 1000px;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%, 0);
+}
+
+.card {
+    display: flex;
+    flex-direction: row;
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+    border-bottom-color: gray;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.card.witout-border {
+    border: none;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+.card-image-block {
+    flex: 1 1 auto;
+}
+
+.card-text-block {
+    padding-right: 50px;
+    width: 60%;
+}
+
+.card-title {
+    color: #aa5bba;
+    font-size: 42px;
+    font-family: Arial,sans-serif;
+    line-height: 0.95;
+    font-weight: 700;
+    background-position: center;
+}
+
+.highlight-text {
+    color: #aa5bba;
+    font-size: 25px;
+    font-family: 'Georgia',serif;
+}
+
+.regular-text {
+    color: #000000;
+    font-size: 20px;
+    font-family: 'Georgia',serif;
+}
+
+.card-title a {
+    color: #aa5bba;
+}
+
+.card-text {
+    color: #aa5bba;
+    font-size: 20px;
+    font-family: 'Arial',Arial,sans-serif;
+    line-height: 1.55;
+    font-weight: 400;
+    background-position: center center;
+    border-color: transparent;
+    border-style: solid;
+}
+
+.card-img-right {
+    max-height: 160px;
+    max-width: 160px;
+    margin-left: 160px;
+}
+
+.card-img-left {
+    max-height: 160px;
+    max-width: 160px;
+}
+
+.card-img-big {
+    max-height: 220px;
+    max-width: 220px;
+}
+
+.card-link {
+    color: #ffffff;
+    font-size: 18px;
+    font-family: 'Arial',Arial,sans-serif;
+    line-height: 1.55;
+    font-weight: 600;
+    border-radius: 30px;
+    background-color: #aa5bba;
+    outline: none;
+    padding: 10px 40px;
+    text-transform: uppercase;
+}
